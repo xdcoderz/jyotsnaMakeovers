@@ -1,0 +1,15 @@
+{
+  "name": "jyotsna-sharma-makeovers",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frontend-only React portfolio website for Jyotsna Sharma Makeovers.",
+  "scripts": {
+    "dev": "npm run dev --workspace frontend",
+    "build": "npm run build --workspace frontend",
+    "preview": "npm run preview --workspace frontend",
+    "start": "npm run preview --workspace frontend"
+  },
+  "workspaces": [
+    "frontend"
+  ]
+}
